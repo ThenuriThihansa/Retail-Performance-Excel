@@ -71,7 +71,7 @@ The project demonstrates the use of data preparation, PivotTables, PivotCharts a
 
 ## Project Files
 
-https://github.com/ThenuriThihansa/Retail-Performance-Excel/blob/main/Retail_Performance.xlsx
+[Download the Excel Project](Retail_Performance.xlsx)
 
 ## Skills Demonstrated
 
